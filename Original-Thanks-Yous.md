@@ -1,0 +1,3 @@
+*Originally created By Dorian Gray*
+
+*Thanks to Bayouking1 and kalazzerx for managing their forks of this script during my long absence to support the community, also thanks to Bayouking1 for fixing rocket fuel calculations. :)Thanks to NovaQuark for creating the best MMO of the century. Thanks to Jericho, Dmentia and Archaegeo from DU Open Source Initiative for learning a lot about DU LUA from their fine scripts. Thanks to TheBlacklist for his testing and his many wonderful suggestions. SVG patterns by Hero Patterns. DU atlas data from Jayle Break.*
