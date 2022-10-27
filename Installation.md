@@ -1,3 +1,6 @@
+> **Note**
+> The linking order is important, or your touchscreen will not work (see installation instructions below). Recommendation: run it with only one screen or two, because otherwise you will likely run into script CPU usage problems before optimizations are done.
+
 1. You need a ship (aka a dynamic core), a databank and a screen (or two, three, ...).
 2. Place a Progamming Board and a databank on your ship.
 3. Link the Programming Board to your ships core, then link the Programming Board to the databank, then link the Programming Board to your screen. You can link it to more than one screens, but I highly recommend you start with 1-3 screens only as adding more screens will most probably will make you run into script shutdowns due to the CPU limit.
