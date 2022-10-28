@@ -1,2 +1,6 @@
 # 3.31d
-- Adds XS Space Tank support and fixes arrows not working.
+- [ADD] XS space tanks
+- [FIX] arrows showing broken elements
+
+# 3.31e
+- [fix] Version mismatch issue
