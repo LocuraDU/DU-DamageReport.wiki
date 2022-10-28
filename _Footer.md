@@ -2,4 +2,4 @@
  | 
 [SpawnItem](https://spawnitem.com/)
  | 
-[GitHub:Credence](https://github.com/CredenceHamby)
+[GitHub:CredenceHamby](https://github.com/CredenceHamby)
