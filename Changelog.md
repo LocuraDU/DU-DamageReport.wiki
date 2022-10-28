@@ -3,4 +3,4 @@
 - [FIX] arrows showing broken elements
 
 # 3.31e
-- [FIX] Version mismatch issue
+- [FIX] fixed Version mismatch
