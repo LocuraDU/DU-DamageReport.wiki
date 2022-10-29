@@ -1,1 +1,1 @@
-![DamageReport](https://github.com/LocuraDU/DU-DamageReport/blob/main/img/du_enable_html.png)
+![DamageReport](https://github.com/LocuraDU/DU-DamageReport/blob/main/img/du_html_enable.png)
