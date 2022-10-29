@@ -1,13 +1,13 @@
 # 3.31d
-- [ADD] XS space tanks
-- [FIX] arrows showing broken elements
+- [ADDED] XS Space Tanks
+- [FIXED] Arrows Showing Broken Elements
 
 # 3.31e
-- [FIX] fixed Version mismatch
-- [REMOVED] removed old urls for support and information that no longer work
-- [ADD] Added new urls for users to get support and information
+- [FIXED] Fixed Version Mismatch
+- [REMOVED] Removed Old URL's For Support And Information That No Longer Work
+- [ADDED] Added New URL's For Users Needing Support And/Or Information
 
 # 3.32 (BETA)
 - [CHANGED] Welcome Screen Logo And Animation
 - [UPDATED] Time Script (Now Using Jericho's Script)
-- [UPDATED] Right side news section on settings screen. It was there, but never used before.
+- [UPDATED] Right Side News Section On Settings Screen. It Was There, But Never Used Before
