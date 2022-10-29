@@ -9,5 +9,5 @@
 
 # 3.32 (BETA)
 - [CHANGED] Welcome Screen Logo And Animation
-- [UPDATED] Time Script (Now Using Jericho's Script) And Should Now Correctly Show Your Time
+- [UPDATED] Time Script (Now Using Jericho's Script) Should Now Correctly Show Your Time
 - [UPDATED] Right Side News Section On Settings Screen. It Was There, But Never Used Before
