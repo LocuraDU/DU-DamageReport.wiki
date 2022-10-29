@@ -10,3 +10,4 @@
 # 3.32 (BETA)
 - [CHANGED] Welcome Screen Logo And Animation
 - [UPDATED] Time Script (Now Using Jericho's Script)
+- [UPDATED] Right side news section on settings screen. It was there, but never used before.
