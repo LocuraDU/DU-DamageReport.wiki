@@ -1,1 +1,1 @@
-![DamageReport](https://github.com/LocuraDU/DU-DamageReport/blob/main/img/DR_Logo1.png)
+![DamageReport](https://github.com/LocuraDU/DU-DamageReport/blob/main/img/Outputsplay.png)
