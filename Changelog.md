@@ -1,13 +1,13 @@
-# 3.31d
+# v3.31d
 - [ADDED] XS Space Tanks
 - [FIXED] Arrows Showing Broken Elements
 
-# 3.31e (10/28/22)
+# v3.31e (10/28/22)
 - [FIXED] Fixed Version Mismatch
 - [REMOVED] Removed Old URL's For Support And Information That No Longer Work
 - [ADDED] Added New URL's For Users Needing Support And/Or Information
 
-# 3.32 (10/30/22)
+# v3.32 (10/30/22)
 - [CHANGED] Welcome Screen Logo And Animation
 - [CHANGED] Time Screen Animated Icon
 - [UPDATED] Time Script (Now Using Jericho's Script) Should Now Correctly Show Your Time
