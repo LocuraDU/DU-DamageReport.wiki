@@ -14,3 +14,4 @@
 - [UPDATED] Right Side News Section On Settings Screen. It Was There, But Never Used Before
 - [ADDED] Tier 5 Scrap
 - [ADDED] Option To Show/Hide Widget
+- [ADDED] Sign Support
