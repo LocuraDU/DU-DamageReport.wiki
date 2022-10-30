@@ -9,6 +9,7 @@
 
 # 3.32 (BETA)
 - [CHANGED] Welcome Screen Logo And Animation
+- [CHANGED] Time Screen Animated Icon
 - [UPDATED] Time Script (Now Using Jericho's Script) Should Now Correctly Show Your Time
 - [UPDATED] Right Side News Section On Settings Screen. It Was There, But Never Used Before
 - [ADDED] Tier 5 Scrap
