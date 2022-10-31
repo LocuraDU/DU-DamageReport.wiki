@@ -17,4 +17,4 @@
 - [ADDED] Sign Support
 
 # v3.33 (10/31/22)
-- [REVERT] New Welcome Screen Logo Caused Issues Replaced Back With Old Logo For Now
+- [REVERT] New Welcome Screen Logo Caused Issues Replaced With Old Logo For Now
