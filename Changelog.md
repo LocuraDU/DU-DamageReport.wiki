@@ -14,11 +14,11 @@
 - [ADDED] Option To Show/Hide Widget
 - [ADDED] Sign Support
 
-# v3.31d
-- [ADDED] XS Space Tanks
-- [FIXED] Arrows Showing Broken Elements
-
 # v3.31e (10/28/22)
 - [FIXED] Fixed Version Mismatch
 - [REMOVED] Removed Old URL's For Support And Information That No Longer Work
 - [ADDED] Added New URL's For Users Needing Support And/Or Information
+
+# v3.31d
+- [ADDED] XS Space Tanks
+- [FIXED] Arrows Showing Broken Elements
