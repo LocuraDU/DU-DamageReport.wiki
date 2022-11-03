@@ -1,11 +1,9 @@
-# v3.31d
-- [ADDED] XS Space Tanks
-- [FIXED] Arrows Showing Broken Elements
+# v3.34 (11/03/22)
+- [FIXED] Fixed issue causing arrows not to blink with ships that have "0" life parts.
+- [CHANGED] Replaced welcome screen logo (again).
 
-# v3.31e (10/28/22)
-- [FIXED] Fixed Version Mismatch
-- [REMOVED] Removed Old URL's For Support And Information That No Longer Work
-- [ADDED] Added New URL's For Users Needing Support And/Or Information
+# v3.33 (10/31/22)
+- [REVERT] New Welcome Screen Logo Caused Issues Replaced With Old Logo For Now
 
 # v3.32 (10/30/22)
 - [CHANGED] Welcome Screen Logo And Animation
@@ -16,9 +14,11 @@
 - [ADDED] Option To Show/Hide Widget
 - [ADDED] Sign Support
 
-# v3.33 (10/31/22)
-- [REVERT] New Welcome Screen Logo Caused Issues Replaced With Old Logo For Now
+# v3.31d
+- [ADDED] XS Space Tanks
+- [FIXED] Arrows Showing Broken Elements
 
-# v3.34 (11/03/22)
-- [FIXED] Fixed issue causing arrows not to blink with ships that have "0" life parts.
-- [CHANGED] Replaced welcome screen logo (again).
+# v3.31e (10/28/22)
+- [FIXED] Fixed Version Mismatch
+- [REMOVED] Removed Old URL's For Support And Information That No Longer Work
+- [ADDED] Added New URL's For Users Needing Support And/Or Information
