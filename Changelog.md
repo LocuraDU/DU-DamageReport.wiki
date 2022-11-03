@@ -18,3 +18,7 @@
 
 # v3.33 (10/31/22)
 - [REVERT] New Welcome Screen Logo Caused Issues Replaced With Old Logo For Now
+
+# v3.34 (11/03/22)
+- [FIXED] Fixed issue causing arrows not to blink with ships that have "0" life parts.
+- [CHANGED] Replaced welcome screen logo (again).
