@@ -1,3 +1,5 @@
+# v3.35 (11/04/2022)
+- [FIX] Till I can figure out why the arrows aren't working with the blink, they have been patched to just stay on.
 # v3.34 (11/03/22)
 - [FIXED] Fixed issue causing arrows not to blink with ships that have "0" life parts.
 - [CHANGED] Replaced welcome screen logo (again).
