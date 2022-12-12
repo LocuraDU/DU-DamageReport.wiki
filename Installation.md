@@ -2,7 +2,8 @@
 > The linking order is important, or your touchscreen will not work (see installation instructions below). Recommendation: run it with only one screen or two, because otherwise you will likely run into script CPU usage problems before optimizations are done.
 
 > **Note**
-> First thing is to enable HTML in your game options. https://github.com/LocuraDU/DU-DamageReport/wiki/Enable-HTML
+> First thing is to enable HTML in your game options. 
+https://github.com/LocuraDU/DU-DamageReport/wiki/Enable-HTML
 
 1. You need a ship (aka a dynamic core), a databank and a screen (or two, three, ...).
 2. Place a Progamming Board and a databank on your ship.
