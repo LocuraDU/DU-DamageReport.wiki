@@ -1,3 +1,5 @@
+# v3.36 (Soon)
+- Fixed an issue with atmospheric fuel tank reporting (@VampSkull)
 # v3.35 (11/04/2022)
 - [FIX] Till I can figure out why the arrows aren't working with the blink, they have been patched to just stay on.
 # v3.34 (11/03/22)
